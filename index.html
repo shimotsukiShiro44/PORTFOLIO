@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="common/reset.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP:wght@200..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body class="wrapper" id="top">
+
+<header>
+  <div class="headerArea">
+    <h1><img src="images/logo.svg" alt="Design House Renovations"></h1>
+
+    <div class="menuWrapper">
+     <input type="checkbox" id="menu-toggle" hidden>
+  
+     <label class="menuIcon" for="menu-toggle">
+       <span></span>
+       <span></span>
+       <span></span>
+     </label>
+  
+     <div class="overLay"></div>
+
+     <nav class="menu">
+       <ul class="navArea">
+         <li><a href="#conceptArea">コンセプト</a></li>
+         <li><a href="#serviceArea">サービス</a></li>
+         <li><a href="#flowArea">施工の流れ</a></li>
+         <li><a href="#qaArea">よくあるご質問</a></li>
+         <li><a href="#contactArea">お問い合わせ</a></li>
+       </ul>
+     </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+   <img src="images/hero 2.jpg" alt="メインビジュアル">
+  </div>
+
+  <section class="conceptSec innerWrap" id="conceptArea">
+    <!-- コンセプトエリア -->
+    <h2 class="title">concept</h2>
+    <p class="subTitle">コンセプト</p>
+    <h3 class="family">家族が笑顔になれる場所</h3>
+    <p class="familyText">家族が集う、温かく居心地の良い空間づくりを目指して、幅広い年代の方に安心して過ごしていただける空間づくりや、お手入れ
+    のしやすい素材を使用したリフォームをご提案いたします。</p>
+  </section>
+
+  <section class="serviceSec innerWrap" id="serviceArea">
+    <!-- サービスエリア -->
+    <h2 class="title">service</h2>
+    <p class="subTitle">サービス</p>
+      <ul class="serviceList">
+        <li class="serviceItembath">
+          <figure>
+            <img src="images/list-1-img.jpg" alt="安全性に配慮した浴室">
+            <figcaption>
+              <h4>浴室</h4>
+              <p class="serviceText">ご家族が一緒に入れる広めの浴槽や手すり等、安全性に配慮しています。</p>
+            </figcaption>
+          </figure>
+          <!-- 後で詳細ページのURLを入れる -->
+          <a href="#" class="moreBtn">more<span class="arrow">▶</span></a>
+        </li>
+        <li class="serviceItemliving">
+          <figure>
+            <img src="images/list-2-img.jpg" alt="くつろぎやすいリビング">
+            <figcaption>
+              <h4>リビング</h4>
+              <p class="serviceText">照明や家具の配置等、くつろぎやすい空間づくりを大切にしています。</p>
+            </figcaption>
+          </figure>
+          <!-- 後で詳細ページのURLを入れる -->
+          <a href="#" class="moreBtn">more<span class="arrow">▶</span></a>
+        </li>
+        <li class="serviceItemkitchen">
+          <figure>
+            <img src="images/list-3-img.jpg" alt="こだわりのキッチン">
+            <figcaption>
+              <h4>キッチン</h4>
+              <p class="serviceText">機能性だけでなく、デザイン性にもこだわっております。</p>
+            </figcaption>
+          </figure>
+          <!-- 後で詳細ページのURLを入れる --> 
+          <a href="#" class="moreBtn">more<span class="arrow">▶</span></a>
+        </li>
+      </ul>
+  </section>
+
+  <section class="flowSec" id="flowArea">
+    <!-- フローエリア -->
+    <h2 class="title">flow</h2>
+    <p class="subTitle">施工の流れ</p>
+    <ul class="flow">
+      <li class="flowItem">ご相談</li>
+      <p class="flowArrow"><img src="images/arrow-60.svg" alt=""></p>
+      <li class="flowItem">現地調査</li>
+      <p class="flowArrow"><img src="images/arrow-70.svg" alt=""></p>
+      <li class="flowItem">お見積り</li>
+      <p class="flowArrow"><img src="images/arrow-80.svg" alt=""></p>
+      <li class="flowItem">ご契約</li>
+      <p class="flowArrow"><img src="images/arrow-90.svg" alt=""></p>        
+      <li class="flowItem">施工</li>
+      <p class="flowArrow"><img src="images/arrow-100.svg" alt=""></p>
+      <li class="flowItem">お引き渡し</li>
+    </ul>
+  </section>
+
+  <section class="qaSec innerWrap" id="qaArea">
+    <!-- QAエリア -->
+    <h2 class="title">Q＆A</h2>
+    <p class="subTitle">よくあるご質問</p>
+    <dl class="qaItemone">
+      <dt><span class="iconQ">Q.</span>見積りは無料ですか？</dt>
+      <dd><span class="iconA">A.</span>はい。お見積りは無料で承っております。ホームページよりお気軽にお問い合わせください。</dd>
+    </dl>
+    <dl class="qaItemtwo">
+      <dt><span class="iconQ">Q.</span>普段通り生活をしながらのリフォーム工事は可能ですか？</dt>
+      <dd>
+        <span class="iconA">A.</span>
+        <span class="answerText">
+            はい。もちろん可能です。工事中の箇所は、何日間か使用できなくなる場合もございますのであらかじめご了承ください。大型リフォームの場合には、仮住まいもお薦めしております。
+        </span>
+      </dd>
+    </dl>
+  </section>
+
+  <section class="contactSec" id="contactArea">
+    <!-- コンタクトエリア -->
+      <h2 class="title">contact</h2>
+      <p class="subTitle">お問い合わせ</p>
+
+      <form class="formArea" action="#" method="post">
+
+        <div class="formRow isRequired inquiryTyperow">
+          <!-- お問い合わせ種別 -->
+          <div class="formLabel">
+            <label>お問い合わせ種別</label>
+            <span class="formRequired"></span>
+          </div>
+          <div class="radioGroup">
+            <label><input type="radio" name="inquiryType" value="資料請求" checked>資料請求</label>
+            <label><input type="radio" name="inquiryType" value="ご相談">ご相談</label>
+          </div>
+        </div>
+
+        <div class="formRow isRequired">
+          <!-- お名前 -->
+          <div class="formLabel">
+            <label for="userName">お名前</label>
+            <span class="formRequired"></span>
+          </div>
+          <input type="text" class="inputSm" id="userName" name="userName" required>
+        </div>
+
+        <div class="formRow isRequired">
+          <!-- フリガナ -->
+          <div class="formLabel">
+            <label for="userKana">フリガナ</label>
+            <span class="formRequired"></span>
+          </div>
+          <input type="text" class="inputSm" id="userKana" name="userKana" required>
+        </div>
+
+        <div class="formRow isRequired">
+          <!-- 電話番号 -->
+          <div class="formLabel">
+            <label for="userTel">電話番号</label>
+            <span class="formRequired"></span>
+          </div>
+          <input type="text" class="inputSm" id="userTel" name="userTel" required>
+        </div>
+
+        <div class="addressGroup">
+          <!-- 住所グループ -->
+          <div class="formRow isRequired">
+           <!-- 〒 -->
+           <div class="formLabel">
+             <label for="userAddress">住所</label>
+             <span class="formRequired"></span>
+           </div>
+           <div class="postRow">
+             <label for="postCode">〒</label>
+             <input type="text" class="inputXs" id="postCode" name="postCode">
+           </div>
+          </div>
+
+          <div class="formRow noLabel noRequiredlabel">
+           <!-- 住所 -->
+           <div class="formLabel">
+             <label></label>
+             <span class="formRequired"></span>
+           </div>
+           <input type="text" class="inputLg" id="userAddress" name="userAddress">
+          </div>
+        </div>
+
+        <div class="formRow isRequired">
+          <!-- メールアドレス -->
+          <div class="formLabel">
+           <label for="userMail">メールアドレス</label>
+           <span class="formRequired"></span>
+          </div>
+          <input type="email" class="inputLg" id="userMail" name="userMail" required>
+        </div>
+
+        <div class="formRow isRequired">
+          <!-- メールアドレス確認用 -->
+          <div class="formLabel">
+           <label for="userMaildoublecheck"> メールアドレス(確認用)</label>
+           <span class="formRequired"></span>
+          </div>
+          <input type="email" class="inputLg" id="userMaildoublecheck" name="userMaildoublecheck" required>
+        </div>
+
+        <div class="formRow noRequiredlabel isTextarea">
+          <!-- お問い合わせ内容 -->
+          <div class="formLabel">
+           <label for="inquiryDetails">お問い合わせ内容</label>
+           <span class="formRequired"></span>
+          </div>
+          <textarea id="inquiryDetails" class="formTextarea" name="inquiryDetails"></textarea>
+        </div>
+
+          <!-- 送信ボタン -->
+          <div class="confirmBtn">
+            <input type="submit" value="入力内容を確認する ▶">
+          </div>
+        
+      </form>
+  </section>
+  
+  <!-- topへ -->
+  <div class="pageToparea">
+    <a href="#top" class="toTop"><img src="images/pageTop.svg" alt="ページトップへ戻る"></a>
+  </div> 
+</main>
+
+<footer>
+  <!-- フッターエリア -->
+  <p><small>© 2023 Design House Renovations</small></p>
+</footer>
+
+</body>
+</html>
